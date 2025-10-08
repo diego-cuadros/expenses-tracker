@@ -1,7 +1,8 @@
 import { useState } from "react";
-import ExpenseList from "./components/expenseList";
+import ExpenseList from "./components/ExpenseList";
 import { ExpenseFilter } from "./components/ExpenseFilter";
-
+import ExpenseForm from "./components/ExpenseForm";
+import categories from "./components/categories";
 function App() {
   const [selectedCategory, setSelectedCategory] = useState("");
 
@@ -27,6 +28,9 @@ function App() {
 
   return (
     <>
+      <div className="mb-5 mx-4">
+        <ExpenseForm></ExpenseForm>
+      </div>
       <div className="mb-3 mx-4">
         <ExpenseFilter
           onSelectCategory={(category) => setSelectedCategory(category)}
